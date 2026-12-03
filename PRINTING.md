@@ -57,6 +57,6 @@ minimum; the project was sliced on a 256 mm bed.
    filament settings carry over.
 3. Calibrate your filament (see above) and slice the model.
 4. Clean the build plate. We used printing glue to ensure good adhesion of the supports
-4. Remove the brim and the tree supports after printing.
+5. Remove the brim and the tree supports after printing.
 
 The model is placed in a way to ensure good visibility on critical regions of the model during printing and  supports are placed closer to the center for better adhesion. 
