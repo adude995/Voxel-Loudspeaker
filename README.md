@@ -23,6 +23,7 @@ version that is easy to build and can be 3D-printed.
 |---|---|
 | [`Voxel4_v1.0.3mf`](Voxel4_v1.0.3mf) | Enclosure, 153 × 153 × 153 mm, one part |
 | [`Voxel4_v1.0_print_project.3mf`](Voxel4_v1.0_print_project.3mf) | OrcaSlicer project: model, placement and print settings |
+| [`images/VX4.002 Build/`](images/VX4.002%20Build/) | Pictures of the build of unit SN 4.002 |
 
 ## Building
 
