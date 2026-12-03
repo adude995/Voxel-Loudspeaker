@@ -10,13 +10,13 @@ adapt them to your own printer and filament.
 
 | | |
 |---|---|
-| Printer | Bambu Lab P1S (enclosed) |
+| Printer | Bambu Lab P1S |
 | Nozzle | 0.6 mm |
 | Build plate | Textured PEI |
 | Filament | PETG (3DJake) |
 | Layer height | 0.25 mm, ≈ 612 layers |
 | Print time | ≈ 17.5 h |
-| Filament | ≈ 613 g, ≈ 97 g of that support |
+| Filament | ≈ 613 g, ≈ 95 g of that support |
 
 The footprint incl. brim is ≈ 192 × 192 mm, so a 220 mm bed is the practical
 minimum; the project was sliced on a 256 mm bed.
@@ -31,8 +31,6 @@ minimum; the project was sliced on a 256 mm bed.
   almost certainly need its own calibration — humidity, batch, printer and
   nozzle all change the result. Run OrcaSlicer's calibration tools (pressure
   advance, flow rate) before committing to the print.
-- ~613 g are used: start with a full 1 kg spool so you don't have to change
-  spools mid-print.
 
 ## Key settings
 
@@ -49,7 +47,7 @@ minimum; the project was sliced on a 256 mm bed.
 | Flow cap | 16 mm³/s |
 | Fan | 50–100 %, 100 % on overhangs |
 | Arc fitting | on |
-| Seam | aligned |
+| Wall Generator | Arachne |
 | Elephant foot | 0.2 mm |
 
 ## How to print
@@ -57,8 +55,8 @@ minimum; the project was sliced on a 256 mm bed.
 1. Open the project file in OrcaSlicer.
 2. On a different printer, select your printer profile — the process and
    filament settings carry over.
-3. Calibrate your filament (see above), slice and print.
+3. Calibrate your filament (see above) and slice the model.
+4. Clean the build plate. We used printing glue to ensure good adhesion of the supports
 4. Remove the brim and the tree supports after printing.
 
-The model is placed on a flat face, rotated in-plane and centered — keep the
-placement from the project file.
+The model is placed in a way to ensure good visibility on critical regions of the model during printing and  supports are placed closer to the center for better adhesion. 
