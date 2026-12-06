@@ -14,8 +14,10 @@ part of the piece [1, 2, 3]. Placing several small first-order arrays around the
 adds envelopment, and changing the ratio of direct to diffuse sound lets
 sources appear at different distances [4, 5].
 
-The IEM loudspeaker cubes [5] showed that this works. Voxel is an updated
+The IEM loudspeaker cubes [5] showed that this works. The Voxel speakers are an updated
 version that is easy to build and can be 3D-printed.
+
+This repository is meant for the 4'' driver version (VX4), but we also developed a 6'' version (VX6). If you're interested in that, contact us directly.
 
 ## Files
 
